@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Login</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e9eef7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login {
+            background: white;
+            padding: 35px;
+            width: 320px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #243b67;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #243b67;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login">
+    <h1>Admin Login</h1>
+
+    <input type="text" id="username"
+    placeholder="Enter Username">
+
+    <input type="password" id="password"
+    placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="message"></p>
+</div>
+
+<script>
+function login() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if (user === "admin" && pass === "1234") {
+        document.getElementById("message").innerText =
+        "Demo login successful!";
+    } else {
+        document.getElementById("message").innerText =
+        "Invalid Username or Password";
+    }
+}
+</script>
+
+</body>
+</html>
