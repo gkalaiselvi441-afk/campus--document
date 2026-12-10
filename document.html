@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Documents</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b67;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #243b67;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .document {
+            background: #eef2ff;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Campus Document Management</h1>
+
+<div class="container">
+    <h2>Upload Document</h2>
+
+    <input type="text" id="docname" placeholder="Document Name">
+
+    <select id="category">
+        <option value="">Select Category</option>
+        <option>Academic</option>
+        <option>Administrative</option>
+        <option>Exam</option>
+        <option>Other</option>
+    </select>
+
+    <input type="file" id="file">
+
+    <button onclick="uploadDocument()">Upload Document</button>
+
+    <h2>Available Documents</h2>
+    <div id="documentList"></div>
+</div>
+
+<script>
+function uploadDocument() {
+    let name = document.getElementById("docname").value;
+    let category = document.getElementById("category").value;
+    let file = document.getElementById("file").files[0];
+
+    if (name === "" || category === "" || !file) {
+        alert("Please fill all details");
+        return;
+    }
+
+    let div = document.createElement("div");
+    div.className = "document";
+
+    let link = document.createElement("a");
+    link.href = URL.createObjectURL(file);
+    link.download = file.name;
+    link.textContent = "Download " + file.name;
+
+    div.textContent = name + " - " + category + " - ";
+    div.appendChild(link);
+
+    document.getElementById("documentList").appendChild(div);
+
+    document.getElementById("docname").value = "";
+    document.getElementById("category").value = "";
+    document.getElementById("file").value = "";
+}
+</script>
+
+</body>
+</html>
