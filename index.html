@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #12345a;
+            color: white;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: #dbeafe;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+            color: #12345a;
+        }
+
+        .hero p {
+            font-size: 17px;
+        }
+
+        .documents {
+            padding: 40px 8%;
+        }
+
+        .documents h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000015;
+        }
+
+        .card h3 {
+            color: #12345a;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+        }
+
+        .card button {
+            background: #12345a;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>CAMPUS DOCUMENT</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#documents">Documents</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Campus Document</h1>
+    <p>Your College Academic Documents in One Place</p>
+</section>
+
+<section class="documents" id="documents">
+    <h2>Our Documents</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Study Materials</h3>
+            <p>Subject-wise study materials and notes.</p>
+            <button onclick="showDetails('Study Materials')">View Details</button>
+        </div>
+
+        <div class="card">
+            <h3>Question Papers</h3>
+            <p>Previous year examination question papers.</p>
+            <button onclick="showDetails('Question Papers')">View Details</button>
+        </div>
+
+        <div class="card">
+            <h3>Syllabus</h3>
+            <p>Department and semester-wise syllabus.</p>
+            <button onclick="showDetails('Syllabus')">View Details</button>
+        </div>
+
+        <div class="card">
+            <h3>Lab Manuals</h3>
+            <p>Practical records and laboratory manuals.</p>
+            <button onclick="showDetails('Lab Manuals')">View Details</button>
+        </div>
+
+        <div class="card">
+            <h3>College Circulars</h3>
+            <p>Important college announcements.</p>
+            <button onclick="showDetails('College Circulars')">View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="documents" id="about">
+    <h2>About Campus Document</h2>
+    <p style="text-align:center;">
+        Campus Document provides easy access to college
+        academic documents and learning resources.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Campus Document. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function showDetails(name) {
+        alert("You selected: " + name);
+    }
+</script>
+
+</body>
+</html>
