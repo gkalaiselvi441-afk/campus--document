@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Documents</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f4f8;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b67;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+        }
+
+        .item {
+            background: #eef2ff;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Search Campus Documents</h1>
+
+    <input type="text" id="search"
+    placeholder="Enter document name..."
+    onkeyup="searchDocument()">
+
+    <div id="list">
+        <div class="item">Academic Calendar</div>
+        <div class="item">Examination Schedule</div>
+        <div class="item">College Circular</div>
+        <div class="item">Fee Structure</div>
+        <div class="item">Time Table</div>
+    </div>
+</div>
+
+<script>
+function searchDocument() {
+    let value = document.getElementById("search").value.toLowerCase();
+    let items = document.getElementsByClassName("item");
+
+    for (let i = 0; i < items.length; i++) {
+        let name = items[i].innerText.toLowerCase();
+
+        items[i].style.display =
+            name.includes(value) ? "block" : "none";
+    }
+}
+</script>
+
+</body>
+</html>
