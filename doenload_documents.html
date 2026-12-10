@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Documents</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f4f8;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b67;
+        }
+
+        .document {
+            background: #eef2ff;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #243b67;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Download Documents</h1>
+
+    <div class="document">
+        <h3>Academic Calendar</h3>
+        <button onclick="downloadFile('Academic Calendar')">
+            Download
+        </button>
+    </div>
+
+    <div class="document">
+        <h3>Examination Schedule</h3>
+        <button onclick="downloadFile('Examination Schedule')">
+            Download
+        </button>
+    </div>
+
+    <div class="document">
+        <h3>College Circular</h3>
+        <button onclick="downloadFile('College Circular')">
+            Download
+        </button>
+    </div>
+</div>
+
+<script>
+function downloadFile(name) {
+    alert(name + " document download is not connected yet.");
+}
+</script>
+
+</body>
+</html>
